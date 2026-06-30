@@ -1,0 +1,45 @@
+# Root .gitignore for MediQueue (Monorepo)
+
+# IDE/Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+Thumbs.db
+db.webproj
+*.DS_Store
+*.directory
+
+# Node/Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Java/Maven Backend
+mediqueue/target/
+mediqueue/.mvn/wrapper/maven-wrapper.jar
+mediqueue/.apt_generated/
+mediqueue/.classpath
+mediqueue/.factorypath
+mediqueue/.project
+mediqueue/.settings/
+mediqueue/.springBeans
+mediqueue/.sts4-cache
+mediqueue/nbproject/private/
+mediqueue/nbbuild/
+mediqueue/dist/
+mediqueue/nbdist/
+mediqueue/.nb-gradle/
+mediqueue/build/
